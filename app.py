@@ -338,8 +338,8 @@ input {
 @st.cache_resource
 def load_model():
 
-    model = joblib.load("final_model.pkl")
-    features = joblib.load("feature_columns.pkl")
+    model = joblib.load("models/feature_columns.pkl")
+    features = joblib.load("models/feature_columns.pkl")
 
     return model, features
 
